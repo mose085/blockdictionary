@@ -27,36 +27,25 @@ li {
 }
 
 li:hover,
-li:active {
+li:focus {
     background-color: rgb(21, 0, 255);
     color: rgb(255, 255, 255);
     font-size: 14px;
     transform: scale(1.5);
+    outline: none;
 }
 
 li:nth-child(-n+20):hover,
-li:nth-child(-n+20):active {
+li:nth-child(-n+20):focus {
     transform-origin: top;
 }
 
 li:nth-child(20n+1):hover,
-li:nth-child(20n+1):active {
+li:nth-child(20n+1):focus {
     transform-origin: left;
 }
 
 li:nth-child(20n):hover,
-li:nth-child(20n):active {
+li:nth-child(20n):focus {
     transform-origin: right;
-}
-
-@media screen and (max-width: 600px) {
-
-    ul {
-        height: auto;
-    }
-
-    li {
-        flex: 1 0 16vw;
-    }
-
 }
