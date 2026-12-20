@@ -51,28 +51,12 @@ li:nth-child(20n):active {
 
 @media screen and (max-width: 600px) {
 
-    html {
-        overflow: hidden;
-    }
-
-    body {
-        position: absolute;
-        width: 100vh;
-        height: 100vw;
-        top: 0;
-        left: 100vw;
-        transform: rotate(90deg);
-        transform-origin: top left;
-    }
-
     ul {
-        width: 100vh;
-        height: 100vw;
+        height: auto;
     }
 
     li {
-        flex: 1 0 5vh;
-        height: 12.5vw;
+        flex: 1 0 16vw;
     }
 
 }
